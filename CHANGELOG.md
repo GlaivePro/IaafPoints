@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Classifier `latvian2027`.
 
+## [1.4.1](https://github.com/GlaivePro/IaafPoints/releases/tag/1.4.1)
+### Added
+- PHP 8.6 support.
 
 ## [1.4.0](https://github.com/GlaivePro/IaafPoints/releases/tag/1.4.0)
 ### Added
